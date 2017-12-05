@@ -1,5 +1,9 @@
 Technical view
 
+https://mail.google.com/mail/u/0/?ui=2&ik=d37b6338d4&view=att&th=16022ddb755ace9d&attid=0.1&disp=safe&realattid=ba03514da5b558b9_0.1&zw
+
+![](https://mail.google.com/mail/u/0/?ui=2&ik=d37b6338d4&view=att&th=16022ddb755ace9d&attid=0.1&disp=safe&realattid=ba03514da5b558b9_0.1&zw)
+
 As shown in picture, a sample of Simon Says Game is expressed with a circuit with all necessary components, includes:
 
 -1x Arduino board
