@@ -4,4 +4,4 @@ In this project, I realized creating a circuit design could be challenging, one 
 
 On the other hand, we learnt the importance of codes (software designs), as hardware will not function with no codes, it is similar to the engine of a car, without the push from engine, the car is just a body. In writing the codes, we practiced and realized how to write clear, precise codes, and that the codes control how the Arduino kit functions, including the reaction time of every light lights up, and the light lights up when the kit is powered on that is controlled using codes. 
 
-This is a good practice in learning the combination of software and hardware, as well as the practices of creating functional hardware designs.
+Doing this project is a good opportunity in practicing the way we learn about the combination of software and hardware, as well as the practices of creating functional hardware designs.
