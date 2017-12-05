@@ -1,0 +1,3 @@
+Conclusion
+
+In this project, I realized creating a circuit design could be challenging, one small mistake in the placement of pins, or the misuse of codes can leads to a fail designed circuit, it may not works, or the results it shown is not correct. From the step- by- step process I had with my fellow group mate, I learned and mastered the concepts of how this circuit works, and is able to create this work, and that gain the experience in circuit design.
