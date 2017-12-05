@@ -3,6 +3,7 @@ Technical view
 As shown in picture, a sample of Simon Says Game is expressed with a circuit with all necessary components, includes:
 
 -1x Arduino board
+
 -1x Breadboard
 -A few sets of wires (colored in green, orange, yellow, blue, white, (black and red for ground and power))
 -Power (battery)
